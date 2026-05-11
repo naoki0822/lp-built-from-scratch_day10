@@ -1,0 +1,264 @@
+@charset "utf-8";
+
+/* 共通項目 */
+
+body {
+  font-family: "noto sans jp", sans-serif;
+  padding: 0;
+  margin: 0;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+li {
+  list-style: none;
+}
+
+.container {
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.text {
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+/* SP */
+
+@media (max-width: 768px){
+  /* ヘッダー */
+
+.header_top {
+  background-color: #4665FF;
+  width: 100%;
+  height: 100px;
+}
+
+.header_top .container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 15px;
+}
+
+.header_logo a {
+  font-size: 32px;
+  font-weight: bold;
+  color: #4665FF;
+  background-color: #fff;
+  padding: 6px 8px;
+}
+
+.header_top nav ul {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.header_top nav ul li a {
+  font-size: 24px;
+  font-weight: bold;
+  color: #fff;
+}
+
+.fv {
+  background-color: #ECEEE9;
+  background-image: url(img/32912521_s.jpg);
+  background-position: right bottom;
+  background-repeat: no-repeat;
+  background-size: 828px;
+  padding: 100px 0;
+}
+
+.fv .container .text {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 100px;
+}
+
+.fv h1 {
+  font-size: 64px;
+  font-weight: bold;
+  line-height: 1.3;
+  text-align: center;
+}
+
+.fv p {
+  font-size: 40px;
+  font-weight: 400;
+  line-height: 1.7;
+  text-align: center;
+}
+
+.fv .btn a {
+  font-size: 36px;
+  font-weight: bold;
+  color: #fff;
+  background-color: #F85151;
+  padding: 19px 59px;
+  border-radius: 40px;
+}
+
+/* CTA */
+
+.cta {
+  background-color: #E5E8ED;
+  background-image: url(img/4353704_s.jpg);
+  background-position: right bottom;
+  background-repeat: no-repeat;
+  background-size: 527px;
+  padding: 100px 0;
+}
+
+.cta .container .text {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 40px;
+}
+
+.cta h1 {
+  font-size: 40px;
+  font-weight: bold;
+  color: #000;
+}
+
+.cta p {
+  font-size: 24px;
+  font-weight: bold;
+  color: #000;
+}
+
+.cta .btn a {
+  font-size: 36px;
+  font-weight: bold;
+  color: #fff;
+  background-color: #F85151;
+  padding: 19px 59px;
+  border-radius: 40px;
+}
+
+}
+
+/* PC */
+
+/* ヘッダー */
+
+.header_top {
+  background-color: #4665FF;
+  width: 100%;
+  height: 100px;
+}
+
+.header_top .container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 15px;
+}
+
+.header_logo a {
+  font-size: 32px;
+  font-weight: bold;
+  color: #4665FF;
+  background-color: #fff;
+  padding: 6px 8px;
+}
+
+.header_top nav ul {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.header_top nav ul li a {
+  font-size: 24px;
+  font-weight: bold;
+  color: #fff;
+}
+
+.fv {
+  background-color: #ECEEE9;
+  background-image: url(img/32912521_s.jpg);
+  background-position: right bottom;
+  background-repeat: no-repeat;
+  background-size: 828px;
+  padding: 100px 0;
+}
+
+.fv .container .text {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 100px;
+}
+
+.fv h1 {
+  font-size: 64px;
+  font-weight: bold;
+  line-height: 1.3;
+  text-align: center;
+}
+
+.fv p {
+  font-size: 40px;
+  font-weight: 400;
+  line-height: 1.7;
+  text-align: center;
+}
+
+.fv .btn a {
+  font-size: 36px;
+  font-weight: bold;
+  color: #fff;
+  background-color: #F85151;
+  padding: 19px 59px;
+  border-radius: 40px;
+}
+
+/* CTA */
+
+.cta {
+  background-color: #E5E8ED;
+  background-image: url(img/4353704_s.jpg);
+  background-position: right bottom;
+  background-repeat: no-repeat;
+  background-size: 527px;
+  padding: 100px 0;
+}
+
+.cta .container .text {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 40px;
+}
+
+.cta h1 {
+  font-size: 40px;
+  font-weight: bold;
+  color: #000;
+}
+
+.cta p {
+  font-size: 24px;
+  font-weight: bold;
+  color: #000;
+}
+
+.cta .btn a {
+  font-size: 36px;
+  font-weight: bold;
+  color: #fff;
+  background-color: #F85151;
+  padding: 19px 59px;
+  border-radius: 40px;
+}
+
+
